@@ -1,0 +1,162 @@
+.ordersContainer {
+  max-width: 800px;
+  margin: 100px auto;
+  padding: 20px;
+}
+
+.ordersContainer h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.searchBox {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.searchBox input {
+  flex: 1;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.searchBox button {
+  padding: 12px 30px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.searchBox button:hover {
+  background: #45a049;
+}
+
+.searchBox button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.ordersResults {
+  margin-top: 20px;
+}
+
+.noOrders {
+  text-align: center;
+  color: #666;
+  padding: 40px;
+  background: #f5f5f5;
+  border-radius: 8px;
+}
+
+.ordersList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.orderCard {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.orderHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f5f5f5;
+}
+
+.orderHeader h3 {
+  margin: 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.status {
+  padding: 5px 15px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.orderInfo {
+  margin-bottom: 15px;
+}
+
+.orderInfo p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.orderItems {
+  margin: 15px 0;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.orderItems h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item span {
+  font-size: 14px;
+  color: #555;
+}
+
+.orderTotal {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #4CAF50;
+  text-align: right;
+  font-size: 18px;
+  color: #333;
+}
+
+@media (max-width: 600px) {
+  .ordersContainer {
+    padding: 10px;
+  }
+
+  .searchBox {
+    flex-direction: column;
+  }
+
+  .orderCard {
+    padding: 15px;
+  }
+
+  .orderHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,12 @@
+
+.about_us .logo{
+    width: 220px;
+}
+
+.about_us .logo img{
+    width: 100%;
+}
+
+.about_us ul li{
+    padding: 16px;
+}

@@ -1,0 +1,39 @@
+.navLinks {
+    display: flex;
+    column-gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navLinks li a {
+    font-size: 20px;
+    color: yellow;
+    text-decoration: none;
+}
+
+.navLinks li a:hover {
+    text-decoration: underline;
+}
+
+@media(max-width:452px) {
+    .navLinks {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(51, 51, 51, 0.9);
+        padding: 20px;
+        z-index: 999;
+    }
+
+    .navLinks li{
+    padding: 10px;
+}
+
+    .navLinks.open {
+        display: flex;
+    }
+}

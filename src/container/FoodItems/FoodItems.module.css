@@ -1,0 +1,101 @@
+.vegetables_sec{
+    padding: 40px;
+    text-align: center;
+}
+
+.vegetables_sec h2{
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+.vegetables_group{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+}
+
+@media(min-width: 425px) and (max-width: 768px){
+    .vegetables_sec h2{
+        font-size: 26px;
+    }
+}
+
+@media(min-width:321px) and (max-width:424px){
+    
+    .vegetables_sec h2{
+        font-size: 22px;
+    }
+
+}
+
+@media(max-width:320px){
+
+    .vegetables_sec h2{
+        font-size: 20px;
+    }
+}
+
+
+.cart_section {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 50;
+}
+
+.cart_button {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cart_button:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(76, 175, 80, 0.4);
+}
+
+.cart_button:active {
+    transform: translateY(0);
+}
+
+/* Alternative: Cart button in header/top */
+/* .cart_section_top {
+    text-align: center;
+    margin: 20px 0;
+    position: sticky;
+    top: 0;
+    background: white;
+    padding: 15px 0;
+    z-index: 5;
+    box-shadow: 0 2px 4px rgba(0,0,0,1);
+} */
+
+/* .cart_button_top {
+    background: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(76, 175, 80, 0.3);
+    transition: all 0.3s ease;
+} */
+
+/* .cart_button_top:hover {
+    background: #45a049;
+    transform: translateY(-1px);
+} */

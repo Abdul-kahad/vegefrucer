@@ -1,0 +1,165 @@
+.ProductSummary {
+  width: 100%;
+  height: 400px;
+  position: fixed;
+  z-index: 100;
+  top: 25vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0); /* Dark overlay behind modal */
+}
+
+.Summary {
+  background-color: white;
+  width: 80%;
+  height: 100%;
+  border-radius: 5px;
+  padding: 24px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  overflow-y: auto;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #666;
+  line-height: 1;
+  padding: 5px;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.Summary h3 {
+  color: #2d5016;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  text-align: center;
+  border-bottom: 3px solid #4caf50;
+  padding-bottom: 10px;
+}
+
+.emptyMessage {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  padding: 30px 20px;
+  font-size: 1.1rem;
+}
+
+.itemsList {
+  margin-bottom: 20px;
+}
+
+.summaryItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summaryItem:last-child {
+  border-bottom: none;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.itemName {
+  font-weight: 600;
+  color: #333;
+  font-size: 1rem;
+}
+
+.itemQuantity {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.itemTotal {
+  font-weight: bold;
+  color: #4caf50;
+  font-size: 1rem;
+}
+
+.totalSection {
+  border-top: 2px solid #4caf50;
+  padding-top: 16px;
+  margin-top: 16px;
+}
+
+.totalItems {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 1rem;
+}
+
+.totalPrice {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #2d5016;
+}
+
+.checkOutBtn{
+  /* position: absolute; */
+  margin-top: 20px;
+  bottom: 20px;
+  padding: 10px;
+  background-color: yellow;
+  border: 1px solid green;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: 0.12s ease;
+}
+
+.checkOutBtn:hover{
+  background-color: rgb(230, 230, 0);
+}
+
+@media (max-width: 768px) {
+  .ProductSummary {
+    padding: 0 10px;
+  }
+  
+  .Summary {
+    padding: 20px;
+  }
+  
+  .Summary h3 {
+    font-size: 1.4rem;
+  }
+  
+  .summaryItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  
+  .itemTotal {
+    align-self: flex-end;
+  }
+}
+
